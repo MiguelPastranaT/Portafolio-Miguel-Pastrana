@@ -32,7 +32,6 @@ const Navbar: React.FC = () => {
         sticky
         top-0
         z-50
-
         bg-card
         border-b
         border-default
@@ -43,14 +42,18 @@ const Navbar: React.FC = () => {
       <div
         className="
           container-custom
-
           flex
           flex-wrap
           items-center
           justify-between
-
-          py-4
-          gap-y-4
+          gap-x-4
+          gap-y-3
+          py-3.5
+          md:grid
+          md:grid-cols-[1fr_auto_1fr]
+          md:gap-x-6
+          md:gap-y-0
+          md:py-4
         "
       >
         {/* Logo */}
@@ -58,51 +61,38 @@ const Navbar: React.FC = () => {
           to="/"
           onClick={handleNavigate}
           className="
-            text-2xl
+            text-xl
+            sm:text-2xl
             font-bold
             text-primary
             transition-theme
             hover:opacity-80
+            whitespace-nowrap
             shrink-0
+            md:justify-self-start
           "
         >
           Miguel Pastrana
         </NavLink>
 
-        {/* Controles (móvil y escritorio) */}
-        <div
-          className="
-            flex
-            items-center
-            gap-3
-            shrink-0
-            order-2
-            md:order-3
-          "
-        >
-          <LanguageSelector />
-          <ThemeToggle />
-        </div>
-
         {/* Menú */}
         <ul
           className="
             order-3
-            md:order-2
-
+            md:order-none
             basis-full
             md:basis-auto
-
             flex
-            justify-center
             items-center
-
-            gap-6
-            md:gap-8
-
+            justify-center
+            gap-5
+            sm:gap-7
+            lg:gap-8
             text-sm
             md:text-base
             font-medium
+            min-w-0
+            md:justify-self-center
           "
         >
           <li>
@@ -135,6 +125,21 @@ const Navbar: React.FC = () => {
             </NavLink>
           </li>
         </ul>
+
+        {/* Controles (móvil y escritorio) */}
+        <div
+          className="
+            flex
+            items-center
+            gap-2.5
+            sm:gap-3
+            shrink-0
+            md:justify-self-end
+          "
+        >
+          <LanguageSelector />
+          <ThemeToggle />
+        </div>
       </div>
     </nav>
   );

@@ -23,12 +23,20 @@ const LanguageSelector: React.FC = () => {
         text-foreground
         border
         border-default
-
         rounded-lg
-        px-3
-        py-2
 
-        text-sm
+        w-auto
+        max-w-[6.75rem]
+        sm:max-w-none
+
+        px-2
+        py-1.5
+        sm:px-3
+        sm:py-2
+
+        text-xs
+        sm:text-sm
+        leading-tight
 
         shadow-theme
         transition-theme
@@ -41,8 +49,8 @@ const LanguageSelector: React.FC = () => {
         cursor-pointer
       "
     >
-      <option value="es">🇪🇸 Español</option>
-      <option value="en">🇺🇸 English</option>
+      <option value="es">🇪🇸 ES</option>
+      <option value="en">🇺🇸 EN</option>
     </select>
   );
 };
