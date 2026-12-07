@@ -144,7 +144,7 @@ const Contact: React.FC = () => {
             {/* GitHub */}
 
             <a
-              href="https://github.com/TUUSUARIO"
+              href="https://github.com/MiguelPastranaT"
               target="_blank"
               rel="noopener noreferrer"
               className="
